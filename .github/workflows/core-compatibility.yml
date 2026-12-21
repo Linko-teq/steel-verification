@@ -13,8 +13,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: dehghoon/linkoteq-structural-core
+          repository: Linko-teq/linkoteq-structural-core
           ref: main
+          token: ${{ secrets.LINKOTEQ_CORE_READ_TOKEN }}
           path: _canonical_core
           persist-credentials: false
       - uses: actions/setup-python@v5
